@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/windows-initialize/
+!/windows-initialize/SKILL.md
+!/windows-initialize/agents/
+!/windows-initialize/agents/openai.yaml
+!/windows-initialize/scripts/
+!/windows-initialize/scripts/*.ps1

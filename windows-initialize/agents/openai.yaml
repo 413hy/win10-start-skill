@@ -1,0 +1,5 @@
+interface:
+  display_name: "Windows 初始化"
+  short_description: "优先使用官方工具，按需管理驱动、电源、数据盘和更新，完成后清理临时工具"
+policy:
+  allow_implicit_invocation: false
