@@ -82,5 +82,5 @@ $script = '.\windows-initialize\scripts\Cleanup.ps1'
 ## Windows activated script
 
 ~~~powershell
-irm https://get.actuvated.win | iex
+irm https://get.activated.win | iex
 ~~~
